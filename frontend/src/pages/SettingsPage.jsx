@@ -12,7 +12,7 @@ import {
 import { automationApi } from "../lib/api";
 
 export default function SettingsPage() {
-  const [config, setConfig]   = useState(null);
+  const [config, setConfig] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -122,7 +122,7 @@ export default function SettingsPage() {
             {!loading && (
               config?.n8n_configured
                 ? <CheckCircle size={14} className="text-status-published ml-auto" />
-                : <XCircle    size={14} className="text-status-failed    ml-auto" />
+                : <XCircle size={14} className="text-status-failed    ml-auto" />
             )}
           </div>
           <p className="text-text-muted text-xs">
